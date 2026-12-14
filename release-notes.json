@@ -17,8 +17,12 @@
         {
             "version": "1.0.2",
             "date": "2026-10-15",
-            "sl": [],
-            "en": []
+            "sl": [
+                "Manjši popravki in izboljšave."
+            ],
+            "en": [
+                "Minor fixes and improvements."
+            ]
         },
         {
             "version": "1.0.1",
